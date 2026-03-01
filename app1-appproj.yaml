@@ -4,10 +4,10 @@ metadata:
   name: app1-project
   namespace: argocd
 spec:
-  description: Project for App1 frontend and backend workloads
+  description: Project for App1 frontend and backend 
   sourceRepos:
-    - https://github.com/CloudWithVarJosh/app1-frontend-config.git
-    - https://github.com/CloudWithVarJosh/app1-backend-config.git
+    - https://github.com/PraveenBharati/app1-frontend-config.git
+    - https://github.com/PraveenBharati/app1-backend-config.git
   destinations:
     - namespace: app1-*
       server: https://kubernetes.default.svc
